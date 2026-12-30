@@ -1,17 +1,30 @@
 # Daemon
 
-> Daemon is a desktop pet for Windows, made by Corner. You hatch him from an egg and raise him
-> on your desktop. He lives on your desktop, walks along your taskbar and keeps you company while you work.
+> Daemon is a desktop pet for Windows, made by Corner. Raise a little pet who lives on your desktop: hatch him from
+> an egg, pet him while you work, dress him in hats and send him to sleep over at a friend's PC. He never dies, and
+> over time he learns from the way you live.
 
-Pet him until his eyes close, dress him in hats, give him a bed, throw him a ball, and send him to sleep over at a
-friend's PC while you peek in. Each egg hatches a different creature, and he learns from the way you live, so no two
-pets end up the same. He never dies and there is nothing to keep alive: no hunger meter, no chores.
+He walks along your taskbar, climbs up your windows, plays with his ball, watches films with you and dances when your
+music comes on. He has 9 feelings and 17 little sounds, and does over 80 little things on his own. There is nothing to
+keep alive: no hunger bar, no chores. Each egg hatches a different creature, so no two pets end up the same.
 
-- Platform: Windows (Steam). Release date: coming soon. A free demo is on Steam.
+## Facts
+
+- Platform: Windows, on Steam. Release date: coming soon.
 - Developer and publisher: Corner.
+- Free demo on Steam: 4 hours with him, with two of the hats and no achievements. The rest comes with the full game.
+- Full game: 32 hats, 5 balls, 3 beds, 7 fireplaces for your desktop and 63 achievements.
+- Sleepovers: your pet walks onto a friend's screen, or theirs comes to yours. They have 13 games they play together,
+  and you can watch and pet yours from your own PC.
+- Cards: you get a card for things you and your pet go through together, with your own pet on it. They are still being
+  made and are not in the demo yet.
+- Streaming: you can stream him, and the money from your videos is yours. In OBS he has his own window, and he climbs up
+  onto a game that runs in a window, so your viewers see him there.
 
 ## Links
 
-- [Steam page](https://store.steampowered.com/app/5260240/): wishlist, trailers, free demo
-- [Press kit](https://playdaemon.com/press): facts, description, pictures
-- Contact: hello@playdaemon.com
+- [Steam page](https://store.steampowered.com/app/5260240/): wishlist and trailers
+- [Free demo](https://store.steampowered.com/app/5468160/)
+- [Press kit](https://playdaemon.com/press): facts, everything he does, pictures and videos to download
+- [For streamers](https://playdaemon.com/press#streamers): how to show him on a stream
+- Contact, also for keys: hello@playdaemon.com
